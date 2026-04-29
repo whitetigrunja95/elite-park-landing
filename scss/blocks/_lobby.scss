@@ -1,0 +1,30 @@
+.lobby {
+  padding: 120px 0 0;
+  margin: 0;
+  
+
+  @include vp-1023 {
+    padding: 84px 0 0;
+ 
+  }
+
+  @include vp-767 {
+    padding: 64px 0 0;
+  }
+
+  &__figure {
+    width: 100vw;
+    margin: 0;
+    display: block;
+    overflow: hidden; 
+    height: auto;
+  }
+  
+  &__img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    object-position: center;
+  }
+}

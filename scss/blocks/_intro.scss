@@ -1,0 +1,221 @@
+.intro {
+  padding: 120px 0 0;
+
+  @include vp-1023 {
+    padding: 80px 0 0;
+  }
+
+  @include vp-767 {
+    padding: 60px 0 0;
+  }
+
+  &__content {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    justify-content: center;
+    gap: 0;
+    margin: 0 0 120px;
+
+    @include vp-1023 {
+      grid-template-columns: auto auto;
+      margin: 0 0 80px;
+    }
+
+    @include vp-767 {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      margin: 0 0 60px;
+    }
+  }
+
+  &__item {
+    width: 456px;
+    height: 100%;
+
+    @media (max-width: 1370px) {
+      width: 100%;
+    }
+
+    @include vp-1023 {
+      width: 266px;
+    }
+
+    @include vp-767 {
+      width: 220px;
+    }
+
+    &--right {
+      @include vp-1023 {
+        display: none;
+      }
+    }
+  }
+
+  &__img {
+    width: 456px;
+    height: 100%;
+    border-bottom-left-radius: 600px;
+    border-bottom-right-radius: 600px;
+
+    @include vp-1023 {
+      width: 266px;
+    }
+
+    @include vp-767 {
+      width: 220px;
+    }
+  }
+
+  &__card {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 92px 38px 91px;
+    margin: 0;
+    border: 1px solid $color-fallow;
+    border-bottom: none;
+    border-radius: 600px 600px 0 0;
+
+    @include vp-1023 {
+      width: 266px;
+      padding: 39px 13px 0;
+    }
+
+    @include vp-767 {
+      width: 220px;
+      padding: 25px 10px;
+    }
+  }
+
+  &__emblem {
+    margin: 0 0 25px;
+    justify-self: center;
+
+    @include vp-1023 {
+      margin: 0 0 20px;
+    }
+
+    svg {
+      @include vp-1023 {
+        width: 70px;
+        height: 94px;
+      }
+
+      @include vp-767 {
+        width: 60px;
+        height: 80px;
+      }
+    }
+  }
+
+  &__sup {
+    font-family: $ff-roboto;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 26px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: $color-fallow;
+    margin: 0 0 10px;
+    text-align: center;
+
+    @include vp-1023 {
+      font-size: 14px;
+      line-height: 20px;
+      margin: 0 0 5px;
+    }
+
+    @include vp-767 {
+      font-size: 10px;
+      line-height: 14px;
+      margin: 0 0 10px;
+    }
+  }
+
+  &__title {
+    font-family: $ff-tenor;
+    font-weight: 400;
+    font-size: 44px;
+    line-height: 50px;
+    letter-spacing: -0.08em;
+    text-align: center;
+    text-transform: uppercase;
+    margin: 0 0 40px;
+
+    @include vp-1023 {
+      font-size: 28px;
+      line-height: 32px;
+      margin: 0 0 20px;
+    }
+
+    @include vp-767 {
+      font-size: 24px;
+      line-height: 28px;
+      margin: 0 0 15px;
+    }
+  }
+
+  &__address {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin: 0;
+    align-items: center;
+    font-family: $ff-roboto;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 26px;
+
+    @include vp-1023 {
+      font-size: 14px;
+      line-height: 20px;
+      gap: 10px;
+      margin: 0;
+    }
+
+    @include vp-767 {
+      gap: 5px;
+    }
+
+    svg {
+      @include vp-1023 {
+        width: 20px;
+        height: 20px;
+      }
+    }
+  }
+
+  &__lead {
+    font-family: $ff-tenor;
+    font-weight: 400;
+    font-size: 34px;
+    line-height: 44px;
+    letter-spacing: -0.08em;
+    text-align: center;
+    text-transform: uppercase;
+    color: $color-fallow;
+    padding: 0;
+    margin: 0 auto;
+    width: 1368px; 
+
+    @media (max-width: 1362px) {
+      width: 100%;
+    }
+
+    @include vp-1023 {
+      font-size: 24px;
+      line-height: 30px;
+      width: 728px;
+    }
+
+    @include vp-767 {
+      font-size: 20px;
+      line-height: 24px;
+      width: 335px;
+    }
+  }
+
+}
+

@@ -1,0 +1,261 @@
+.park {
+  padding: 120px 0 0;
+
+  @include vp-1023 {
+    padding: 70px 0 0;
+  }
+
+  @include vp-767 {
+    padding: 47px 0 0;
+  }
+
+  &__content {
+    display: flex;
+    gap: 173px;
+    align-items: center;   
+    margin: 0 0 120px;
+
+    @media (max-width: 1280px) {
+      gap: 140px;
+    }
+
+    @include vp-1023 {
+      display: flex;
+      gap: 26px;
+      margin: 0 0 78px;
+      align-items: center;
+    }
+
+
+    @include vp-767 {
+      flex-direction: column;
+      gap: 40px;
+      margin: 0 0 34px;
+    }
+  }
+
+  &__figure {
+    margin: 0;
+    padding: 0;
+    width: 700px;
+    height: 700px;
+   
+    
+    @media (max-width: 1460px) {
+    width: 100%;
+    height: 100%;
+    align-self: center; 
+    
+    }
+
+
+    @include vp-1023 {
+      width: 340px;
+      height: 340px;
+    }
+
+    @include vp-767 {
+      width: 335px;
+      height: 335px;
+    }
+  }
+
+  &__text {
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    padding: 0;
+    gap: 30px;
+
+    @include vp-1023 {
+      align-items: center;
+      gap: 16px;
+    }
+
+    @include vp-767 {
+      gap: 15px;
+    }
+  }
+
+  &__title {
+    font-family: $ff-tenor;
+    font-weight: 400;
+    font-size: 34px;
+    line-height: 44px;
+    letter-spacing: -0.08em;
+    text-transform: uppercase;
+    color: $color-fallow;
+    margin: 0 0 0 7px;
+    width: 440px;
+
+    @include vp-1023 {
+      font-size: 24px;
+      line-height: 30px;
+      width: 340px;
+    }
+
+    @include vp-767 {
+      font-size: 20px;
+      line-height: 24px;
+      text-align: start;
+      width: 335px;
+
+    }
+
+  }
+  &__bullets {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 0 0 0 16px;
+    margin: 0;
+    width: 495px;
+    list-style-type: none;
+
+    @include vp-1023 {
+      width: 346px;
+      gap: 10px;
+    }
+
+    @include vp-767 {
+      width: 320px;
+    }
+
+  
+  }
+
+  &__bullet {
+    font-family: $ff-roboto;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 26px;
+    position: relative;
+
+    @include vp-1023 {
+      font-size: 14px;
+      line-height: 20px;
+    }
+  }
+
+  .park__bullet::before {
+    content: "";
+    position: absolute;
+    left: -12px;
+    top: 8px;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: $color-fallow;
+
+    @include vp-767 {
+      left: -16px;
+      top: 7px;
+    }
+  }
+
+  &__kpi {
+    display: grid;
+    grid-template-columns: 1fr 189px 1fr;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    gap: 0 84px;
+    align-items: center;
+    position: relative;
+    min-height: 100px;
+
+    @include vp-1023 {
+      grid-template-columns: 1fr 143px 1fr;
+      gap: 0 32px;
+    }
+
+    @include vp-767 {
+      gap: 0 6px;
+    }
+  }
+
+  &__kpi-arrow {
+    margin: 0;
+    padding: 0;
+    flex: 0 0 auto;
+    position: relative;
+    top: -30px;
+    width: 100%;
+    height: 100%;
+
+    @include vp-1023 {
+      top: -20px;
+    }
+  }
+
+  &__kpi-content {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 28px;
+    margin: 0 auto;
+    text-align: center;
+
+    @include vp-1023 {
+      gap: 22px;
+    }
+
+    @include vp-767 {
+      gap: 20px;
+    }
+  }
+
+  &__kpi-number {
+    font-family: $ff-tenor;
+    font-weight: 400;
+    font-size: 140px;
+    line-height: 100px;
+    letter-spacing: -0.04em;
+    text-transform: uppercase;
+    color: $color-fallow;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 15px;
+    align-items: flex-end;
+
+    @include vp-1023 {
+      font-size: 90px;
+      line-height: 70px;
+      align-items: center;
+      gap: 10px;
+    }
+
+    @include vp-767 {
+      font-size: 70px;
+      line-height: 50px;
+      gap: 5px;
+      align-items: flex-end;
+    }
+  }
+
+  &__kpi-value {
+    font-size: 34px;
+    line-height: 44px;
+    padding: 0;
+    margin: 0;
+    letter-spacing: 0;
+
+    @include vp-1023 {
+      font-size: 14px;
+      line-height: 18px;
+    }
+  }
+
+  &__kpi-caption {
+    font-size: 18px;
+    line-height: 26px;
+    margin: 0;
+    padding: 0;
+
+    @include vp-1023 {
+      font-size: 14px;
+      line-height: 20px;
+    }
+  }
+}

@@ -1,0 +1,253 @@
+.luxury {
+  padding: 120px 0 0;
+
+  @include vp-1023 {
+    padding: 80px 0 0;
+  }
+
+  @include vp-767 {
+    padding: 60px 0 0;
+  }
+
+  &__wrap {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 85px;
+    align-items: center;
+
+    @media (max-width: 1450px) {
+      gap: 70px;
+    }
+
+    @media (max-width: 1280px) {
+      gap: 50px;
+    }
+
+    @include vp-1023 {
+      display: flex;
+      flex-direction: column;
+      gap: 34px;
+    }
+
+    @include vp-767 {
+      gap: 38px;
+    }
+  }
+
+  &__left {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+
+    @include vp-1023 {
+      gap: 20px;
+      align-items: center;
+    }
+
+    @include vp-767 {
+      gap: 17px;
+      text-align: center;
+    }
+  }
+
+  &__title {
+    font-family: $ff-tenor;
+    font-weight: 400;
+    font-size: 34px;
+    line-height: 44px;
+    letter-spacing: -0.08em;
+    text-transform: uppercase;
+    color: $color-fallow;
+    width: 485px;
+    margin: 0 0 0 4px;
+    padding: 0;
+
+    @media (max-width: 1418px) {
+      width: 100%;
+    }
+
+    @include vp-1023 {
+      font-size: 24px;
+      line-height: 30px;
+      width: 340px;
+      text-align: center;
+    }
+
+    @include vp-767 {
+      font-size: 20px;
+      line-height: 24px;
+      width: 295px;
+    }
+  }
+
+  &__text {
+    font-family: $ff-roboto;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 26px;
+    width: 485px;
+    margin: 0 0 10px;
+
+    @media (max-width: 1418px) {
+      width: 100%;
+    }
+
+    @include vp-1023 {
+      text-align: center;
+      font-size: 14px;
+      line-height: 20px;
+      width: 340px;
+      margin: 0;
+    }
+
+    @include vp-767 {
+      width: 295px;
+      text-align: center;
+    }
+  }
+
+  &__link {
+    width: 220px;
+    padding: 17px;
+    font-family: $ff-roboto;
+    font-size: 18px;
+    line-height: 26px;
+    color: $color-fallow;
+    border-bottom-left-radius: 40px;
+    border-top-right-radius: 40px;
+    background: transparent;
+    border: 1px solid $color-fallow;
+    text-align: center;
+
+    @include vp-1023 {
+      width: 180px;
+      font-size: 14px;
+      line-height: 20px;
+      padding: 15px 35px;
+      margin: 0 auto;
+    }
+
+    &:hover {
+      background-color: $color-fallow;
+      color: $color-rustic-red;
+    }
+
+    &:focus {
+      background-color: $color-fallow;
+      color: $color-rustic-red;
+    }
+  }
+
+  &__right {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    align-items: center;
+    justify-items: center;
+
+    @include vp-767 {
+      min-height: 285px;
+    }
+  }
+
+  &__badge {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    border: 1px solid $color-fallow;
+    border-bottom: none;
+    border-radius: 600px 600px 0 0;
+    margin: 0;
+    padding: 241px 70px;
+    height: 100%;
+
+    @media (max-width: 1450px) {
+      width: 100%;
+    }
+
+    @media (max-width: 1210px) {
+      padding: 241px 0;
+    }
+
+    @include vp-1023 {
+      width: 230px;
+      padding: 133px 35px;
+    }
+
+    @include vp-767 {
+      width: 160px;
+      padding: 84px 10px 83px;
+    }
+  }
+
+  &__badge-num {
+    font-family: $ff-tenor;
+    font-weight: 400;
+    font-size: 140px;
+    line-height: 100px;
+    letter-spacing: -0.04em;
+    text-align: center;
+    text-transform: uppercase;
+    color: $color-fallow;
+    margin: 0 0 40px;
+
+    @include vp-1023 {
+      font-size: 90px;
+      line-height: 70px;
+      margin: 0 0 14px;
+    }
+
+    @include vp-767 {
+      font-size: 70px;
+      line-height: 50px;
+      margin: 0 0 20px;
+    }
+  }
+
+  &__badge-sub {
+    font-family: $ff-tenor;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 26px;
+    letter-spacing: -0.08em;
+    text-align: center;
+    text-transform: uppercase;
+    color: $color-fallow;
+    width: 260px;
+    margin: 0;
+
+    @include vp-1023 {
+      font-size: 14px;
+      line-height: 18px;
+      width: 160px;
+    }
+
+    @include vp-767 {
+      font-size: 12px;
+      line-height: 16px;
+      width: 140px;
+    }
+  }
+
+  &__figure {
+    width: 400px;
+    height: 100%;
+    margin: 0;
+    
+
+    @include vp-1023 {
+      width: 230px;
+    }
+
+    @include vp-767 {
+      width: 160px;
+    }
+
+    img {
+      border-bottom-left-radius: 600px;
+      border-bottom-right-radius: 600px;
+      object-fit: cover;
+    }
+  }
+}

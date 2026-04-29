@@ -1,0 +1,79 @@
+.hero {
+  padding: 30px;
+  position: relative;
+  min-height: 740px;
+  display: flex;
+  flex-direction: column;
+
+  @include vp-1023 {
+    min-height: 460px;
+  }
+
+  @include vp-767 {
+    min-height: auto;
+    padding: 0;
+    height: auto;
+    flex-direction: column-reverse;
+    gap: 20px;   
+  }
+
+  &::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(180deg,rgba(0, 0, 0, 0) 0%,rgba(0, 0, 0, 0) 69.07%,#000 100%);
+    z-index: 0;
+
+    @include vp-767 {
+      display: none;
+    }
+  }
+
+  &__title {
+    font-family: $ff-tenor;
+    font-weight: 400;
+    font-size: 60px;
+    line-height: 70px;
+    letter-spacing: -0.08em;
+    text-align: center;
+    text-transform: uppercase;
+    width: 800px;
+    margin: auto auto 0;
+    z-index: 1;
+
+    @include vp-1023 {
+      font-size: 40px;
+      line-height: 46px;
+      width: 520px;
+    }
+
+    @include vp-767 {
+      font-size: 28px;
+      line-height: 36px;
+      width: 335px;
+      margin: 0 auto;
+    }
+  }
+
+  &__img {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    z-index: -1;
+
+    @include vp-1023 {
+      min-height: 460px;
+    }
+
+    @include vp-767 {
+      position: relative;
+      margin: 0;
+      min-height: 0;              
+    }
+  }
+}

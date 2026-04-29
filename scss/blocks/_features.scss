@@ -1,0 +1,130 @@
+.features {
+  padding: 120px 0 0;
+
+  @include vp-1023 {
+    padding: 82px 0 0;
+  }
+
+  @include vp-767 {
+    padding: 70px 0 0;
+  }
+
+  &__wrap {
+    display: grid;
+    grid-template-columns: 1fr 400px;
+    gap: 168px;
+    align-items:center;
+    padding: 0;
+    margin: 0;
+
+    @media (max-width: 1280px) {
+      gap: 50px;
+    }
+
+    @include vp-1023 {
+      display: flex;
+      flex-direction: column;
+      gap: 76px;
+    }
+
+    @include vp-767 {
+      gap: 38px;
+    }
+  }
+
+  &__left {
+    display: flex;
+    flex-direction: column;
+
+    @include vp-1023 {
+      gap: 20px;
+    }
+
+    @include vp-767 {
+      gap: 15px;
+    }
+  }
+
+  &__lead {
+    font-family: $ff-roboto;
+    font-size: 18px;
+    line-height: 26px;
+    font-weight: 400;
+    margin: 0 0 30px;
+
+    @include vp-1023 {
+      font-size: 14px;
+      line-height: 20px;
+      margin: 0;
+    }
+  }
+
+  &__cols {
+    display: flex;
+    gap: 28px;
+  }
+
+  &__list {
+    columns: 2;
+    padding: 0;
+    margin: 0;
+
+    @include vp-767 {
+      display: flex;
+      flex-direction: column;
+    }
+  }
+
+  &__item {
+    padding-left: 10px;
+    font-size: 18px;
+    line-height: 26px;
+    position: relative;
+    list-style: none;
+    margin: 0 0 15px;
+
+    @include vp-1023 {
+      font-size: 14px;
+      line-height: 20px;
+    }
+  }
+
+  &__right {
+    height: 100%;
+    padding: 100px 104px 0;
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    border: 1px solid $color-fallow;
+    border-bottom: none;
+    border-radius: 600px 600px 0 0;
+
+    @include vp-1023 {
+      border: none;
+      width: 728px;
+      padding: 0;
+    }
+
+    @include vp-767 {
+      width: 280px;
+      display: grid;
+      grid-auto-flow: column;
+      margin: 0 auto;
+    }
+  }
+
+  .features__item::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 12px;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: $color-fallow;
+
+    @include vp-1023 {
+      top: 7px;
+    }
+  }
+}
