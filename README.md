@@ -15,7 +15,7 @@
 - Градиентное наложение для читаемости текста на фоне
 
 ## 🚀 Демо
-https://твой-ник.github.io/first-project-landing/
+https://elite-park-landing.vercel.app/
 
 ## 📂 Структура проекта
 project/
